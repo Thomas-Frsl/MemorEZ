@@ -84,7 +84,9 @@ export function logout() {
     setSession(null);
 }
 export async function recoverPassword(email) {
-    await request('/auth/v1/recover', { method: 'POST', body: { email } });
+    const redirectTo = new URL('./', window.location.href);
+    const query = new URLSearchParams({ redirect_to: redirectTo.href });
+    await request(`/auth/v1/recover?${query}`, { method: 'POST', body: { email } });
 }
 export async function updatePassword(accessToken, password) {
     await request('/auth/v1/user', { method: 'PUT', token: accessToken, body: { password } });

@@ -1,5 +1,10 @@
 # Historique
 
+## 1.4.1
+
+- Adresse de retour explicite pour les liens de récupération du mot de passe, compatible avec les sous-répertoires GitHub Pages.
+- Tests de non-régression et documentation des URL autorisées dans Supabase.
+
 ## 1.4.0
 
 - Préparation du dépôt public et de la publication GitHub Pages.

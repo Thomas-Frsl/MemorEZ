@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const cachePrefix = `memorez:${scope}:`;
-const cacheName = `${cachePrefix}1.4.0`;
+const cacheName = `${cachePrefix}1.4.1`;
 const files = [
   './', './index.html', './styles.css', './config.js', './manifest.webmanifest',
   './src/app.mjs', './src/domain.mjs', './src/db.mjs', './src/sync.mjs',

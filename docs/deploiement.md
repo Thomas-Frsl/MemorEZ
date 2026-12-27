@@ -24,6 +24,14 @@ Ne pas réexécuter le SQL : le modèle n’a pas changé depuis la v1.3.2. Dans
 
 Sur l’écran d’entrée de MemorEZ, choisir Configurer Supabase et saisir l’URL de l’instance et la clé publique `anon` déjà utilisée. La clé `anon` historique est celle validée avec la version précédente. Ne jamais saisir de clé `service_role`, `sb_secret_...` ou un jeton d’administration. Connecter le compte existant et utiliser Paramètres > Synchroniser maintenant pour récupérer les données.
 
+### Réinitialisation de mot de passe
+
+Dans **Authentication > URL Configuration**, vérifier que **Site URL** contient l’adresse complète de MemorEZ, sous-répertoire et barre oblique finale inclus. Exemple : `https://<compte>.github.io/MemorEZ/` (et non `https://<compte>.github.io/`). Ajouter cette même adresse exacte aux **Redirect URLs**. Pour un déploiement local supplémentaire, ajouter aussi l’adresse locale réellement utilisée, sans remplacer la Site URL de production.
+
+La demande de récupération précise l’adresse de retour calculée depuis la page courante, sans ses paramètres ni son fragment. Supabase doit autoriser cette adresse ; sinon, il peut utiliser une URL de repli. Si le modèle d’e-mail **Reset password** a été personnalisé, vérifier qu’il utilise le lien Supabase `{{ .ConfirmationURL }}`.
+
+Demander un nouveau lien après toute modification, puis l’ouvrir dans un navigateur où MemorEZ est déjà configuré pour le même projet Supabase. Ne pas partager le lien de récupération : il permet de modifier le mot de passe. Aucun changement de schéma SQL n’est requis.
+
 ### Nouvelle instance
 
 Créer un projet Supabase dédié, activer l’authentification e-mail/mot de passe et installer `supabase/schema.sql` dans SQL Editor. Configurer les URL de redirection et la confirmation d’adresse. Vérifier les politiques RLS et les RPC avec deux comptes distincts avant ouverture à des tiers.

@@ -1,6 +1,6 @@
 {
   "name": "memorez",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "private": true,
   "type": "module",
   "description": "Application offline-first de révisions espacées et d'organisation",

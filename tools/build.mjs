@@ -26,7 +26,7 @@ for (const file of files) {
 const worker = await readFile(join(root, 'sw.js'), 'utf8');
 hash.update(publicConfig).update(worker);
 const revision = hash.digest('hex').slice(0, 16);
-await writeFile(join(output, 'sw.js'), worker.replace('1.4.0', `1.4.0-${revision}`));
+await writeFile(join(output, 'sw.js'), worker.replace('1.4.1', `1.4.1-${revision}`));
 // La configuration personnelle reste dans le navigateur, jamais dans le site publié.
 await writeFile(join(output, 'config.js'), publicConfig);
 await writeFile(join(output, '.nojekyll'), '');
