@@ -1,6 +1,7 @@
 # MemorEZ
 
 Application de révisions espacées et d’organisation quotidienne. Elle fonctionne dans le navigateur et s’installe comme PWA sur Android et les ordinateurs compatibles.
+https://thomas-frsl.github.io/MemorEZ/
 
 ## Fonctionnalités
 
