@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+node_modules/
+dist/
+coverage/
+*.local.js
+*.log
+memorez-backup*.json
+memorez-export*.json
+
+MemorEZ-sauvegarde-*.json
